@@ -1,2 +1,62 @@
-# Zato-Belarusian-Translation
-Поўны беларускі пераклад візуальнай навелы Z.A.T.O. // I Love the World and Everything In It | Complete Belarusian translation
+<p align="center">
+  <img src="game/tl/belarusian/images/logo/zatotitle.png" alt="З.А.Т.О. // Я люблю свет і ўсё, што ў ім ёсць" width="600">
+</p>
+
+<p align="center">
+  <b>Беларуская</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>
+</p>
+
+<h1 align="center">З.А.Т.О. // Я люблю свет і ўсё, што ў ім ёсць</h1>
+
+<p align="center">
+  Поўны фанатскі пераклад на беларускую мову (афіцыйны правапіс / наркамаўка)
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Пераклад-100%25-2ea44f?style=flat-square" alt="Пераклад 100%">
+  <img src="https://img.shields.io/badge/Мова-Беларуская%20(наркамаўка)-c8313e?style=flat-square" alt="Беларуская мова">
+  <img src="https://img.shields.io/badge/Рухавік-Ren'Py-ff7f7f?style=flat-square" alt="Ren'Py">
+</p>
+
+<p align="center">
+  <a href="https://github.com/SerafimH/Zato-Belarusian-Translation/releases/latest">
+    <img src="https://img.shields.io/badge/Спампаваць%20патч-Releases-2ea44f?style=for-the-badge" alt="Спампаваць патч">
+  </a>
+</p>
+
+---
+
+## Што перакладзена
+
+- **Увесь сюжэт гульні (100%):** пралог, эпізод 1, эпізод 2 (усе 7 дзён) і эпізод 3.
+- **Інтэрфейс і меню:** галоўнае і гульнявое меню, хуткае меню, выбар эпізоду, галерэя, налады, захаванні, журнал, кіраванне, цітры і сістэмныя дыялогі.
+- **Экранныя тэксты і вершы:** даты, радыёсігналы, фінальныя цітры і перакладныя экраны абодвух вершаў Асі *(рускія арыгіналы пад агучванне захаваны, як задумана аўтарам)*.
+- **Графіка і відэа:** уступнае відэа, лагатыпы гульні і эпізодаў, элементы меню, выявы фінальных цітраў, тэкставыя анімацыі, фоны з надпісамі і заглушка заблакаваных выяў у галерэі.
+
+> [!NOTE]
+> Бонусны скетчбук у галерэі (адкрываецца пасля праходжання) пакінуты на мове арыгінала.
+
+## Усталёўка
+
+1. Спампуйце архіў з патчам на старонцы [Releases](https://github.com/SerafimH/Zato-Belarusian-Translation/releases/latest).
+2. Распакуйце архіў і скапіюйце папку `game` у каранёвую папку гульні (туды, дзе знаходзяцца `ZATO.exe`, `ZATO.sh` або `ZATO.app`).
+   - *У Steam:* націсніце правай кнопкай мышы па гульні ў бібліятэцы → **Кіраванне** → **Праглядзець лакальныя файлы**.
+3. Пацвердзіце аб'яднанне папак, калі сістэма спытае *(зыходныя файлы гульні не перазапісваюцца)*.
+4. Запусціце гульню — беларуская мова ўключыцца аўтаматычна.
+
+## Выдаленне
+
+Выдаліце папку `game/tl/belarusian` з каранёвай папкі гульні.
+
+## Памылкі і заўвагі
+
+Калі вы заўважылі абдрукоўку, памылку ў перакладзе або праблему з адлюстраваннем тэксту ці графікі — паведаміце пра гэта ў раздзеле [Issues](https://github.com/SerafimH/Zato-Belarusian-Translation/issues).
+
+## Арыгінальная гульня
+
+Гульня **Z.A.T.O. // I Love the World and Everything In It** створана **Ferry (Nopanamaman)** і даступна бясплатна:
+
+- [Steam](https://store.steampowered.com/app/4122860/)
+- [itch.io](https://nopanamaman.itch.io/z-a-t-o-i-love-the-world-and-everything-in-it)
+
+> Гэта неафіцыйны фанатскі пераклад. Усе правы на арыгінальную гульню, сюжэт, графіку і музыку належаць іх аўтарам.
